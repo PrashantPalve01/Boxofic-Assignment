@@ -1,0 +1,57 @@
+/* header */
+.Navbar {
+  background-color: tomato;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* product page  */
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sorting-section {
+  width: 20%;
+}
+
+.product-section {
+  width: 80%;
+}
+
+.product-section .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  height: auto;
+  width: 30%;
+  border: 1px solid gray;
+  box-shadow: 1px 2px solid;
+  margin: 10px;
+}
+
+.card .card-header img {
+  width: 80%;
+  height: 200px;
+}
+
+.card .card-body {
+  padding: 20px;
+}
+
+.card .card-body div {
+  justify-content: center;
+}
+
+.card .card-body div > button {
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
